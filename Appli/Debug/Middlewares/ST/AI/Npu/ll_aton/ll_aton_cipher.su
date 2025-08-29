@@ -1,0 +1,5 @@
+C:/Users/nogueirp/OneDrive - STMicroelectronics/Tuto_Nucleo_Julian/Middlewares/ST/AI/Npu/ll_aton/ll_aton_cipher.c:44:5:LL_Streng_EncryptionInit	8	static
+C:/Users/nogueirp/OneDrive - STMicroelectronics/Tuto_Nucleo_Julian/Middlewares/ST/AI/Npu/ll_aton/ll_aton_cipher.c:65:5:LL_Streng_WeightEncryptionInit	40	static
+C:/Users/nogueirp/OneDrive - STMicroelectronics/Tuto_Nucleo_Julian/Middlewares/ST/AI/Npu/ll_aton/ll_aton_cipher.c:84:5:LL_Busif_SetKeys	12	static
+C:/Users/nogueirp/OneDrive - STMicroelectronics/Tuto_Nucleo_Julian/Middlewares/ST/AI/Npu/ll_aton/ll_aton_cipher.c:120:5:LL_EpochCtrl_EncryptionInit	8	static
+C:/Users/nogueirp/OneDrive - STMicroelectronics/Tuto_Nucleo_Julian/Middlewares/ST/AI/Npu/ll_aton/ll_aton_cipher.c:148:5:LL_DmaCypherInit	184	static
