@@ -1,0 +1,1 @@
+# STM32N6-Nucleo-AI-Model-Tutorial-from-Scratch
